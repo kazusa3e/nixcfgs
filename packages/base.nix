@@ -34,6 +34,7 @@ with pkgs;
   lazygit
   gh
   latest.tmux
+  atuin
 
   # Runtimes and containers.
   nodejs
