@@ -35,6 +35,7 @@ with pkgs;
   gh
   latest.tmux
   atuin
+  (callPackage ./opentodo-cli.nix { })
 
   # Runtimes and containers.
   nodejs
