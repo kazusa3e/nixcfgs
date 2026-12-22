@@ -43,6 +43,9 @@ with pkgs;
   bash-language-server
   shfmt
 
+  # Markdown.
+  marksman
+
   # Web.
   prettier
   prettierd
