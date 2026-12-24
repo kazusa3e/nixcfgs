@@ -11,6 +11,7 @@
   ];
   extraPackages = { pkgs, latest, ... }: [
     pkgs.tshark
+    pkgs.tcpreplay
     latest.claude-code
   ];
 }
