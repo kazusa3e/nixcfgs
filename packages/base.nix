@@ -61,4 +61,5 @@ with pkgs;
   perf
   strace
   iotop
+  latest.rr
 ]

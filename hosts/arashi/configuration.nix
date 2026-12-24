@@ -91,6 +91,7 @@ in
     htop
     git
     tree
+    bpftrace
   ];
 
   environment.pathsToLink = [ "/share/nix-direnv" ];
