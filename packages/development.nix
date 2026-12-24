@@ -54,4 +54,5 @@ with pkgs;
   taplo
   vscode-json-languageserver
   yaml-language-server
+  docker-compose-language-service
 ]
