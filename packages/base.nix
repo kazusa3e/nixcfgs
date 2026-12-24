@@ -53,6 +53,9 @@ with pkgs;
 ]
 
 ++ lib.optionals stdenv.isLinux [
+  man-db
+  man-pages
+
   # Linux diagnostics.
   sysstat
   perf
